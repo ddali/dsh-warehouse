@@ -1,0 +1,9 @@
+# dsh-warehouse — bundle patch layer
+#
+# 把共享仓库插件作为一条宿主服务行插入 DSH profile。
+# host 侧挂 tools.guard 落点守卫；client 半侧在设置页左侧导航（settings.section）挂一条配置入口（见 package.json dsh.client）。
+#
+# name 必须与 package.json 的 name 完全一致。
+- insert:
+    - id: warehouse
+      name: "@sharedkit/dsh-warehouse"
