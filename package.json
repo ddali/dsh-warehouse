@@ -1,7 +1,7 @@
 {
   "name": "@sharedkit/dsh-warehouse",
-  "version": "0.2.1",
-  "description": "DSH 共享仓库：插件自己接管 PATH 与包管理器全局落点，让装包/下载/写成品默认落进用户指定的工具库、成品库、草稿库；越界落点在 pre-execute 门禁拒绝并给出正确目录。",
+  "version": "0.3.0",
+  "description": "DSH 共享仓库：插件自己接管 PATH 与包管理器全局落点，让装包/下载/写成品默认落进用户指定的工具库、成品库、草稿库；越界落点与从 CDN 重复下载已登记的前端库，在 pre-execute 门禁拒绝并给出正确目录或本地副本位置。",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -17,6 +17,7 @@
     "lib",
     "cordis.patch.yml",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "engines": {
